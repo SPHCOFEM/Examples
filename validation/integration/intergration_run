@@ -1,0 +1,12 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/validation/integration
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < liquid_2D_broken_dam_0.in > liquid_2D_broken_dam_0.txt 
+../../../solver/source/GCC/sphcofem < liquid_2D_broken_dam_1.in > liquid_2D_broken_dam_1.txt 
+../../../solver/source/GCC/sphcofem < liquid_2D_broken_dam_2.in > liquid_2D_broken_dam_2.txt 
+../../../solver/source/GCC/sphcofem < liquid_2D_broken_dam_3.in > liquid_2D_broken_dam_3.txt 
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

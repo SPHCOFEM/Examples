@@ -1,0 +1,12 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/validation
+
+clear
+start=$(date +%s)
+
+../../solver/source/GCC/sphcofem < gas_1D_shock_tube.in > gas_1D_shock_tube.txt 
+../../solver/source/GCC/sphcofem < liquid_2D_broken_dam.in > liquid_2D_broken_dam.txt 
+../../solver/source/GCC/sphcofem < liquid_2D_curved_tube.in > liquid_2D_curved_tube.txt 
+../../solver/source/GCC/sphcofem < liquid_3D_crashing_ball.in > liquid_3D_crashing_ball.txt 
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

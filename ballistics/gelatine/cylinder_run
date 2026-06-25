@@ -1,0 +1,17 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/ballistics/material
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_symmetry_static.in > cylinder_SPH_FEM_3D_symmetry_static.txt
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_symmetry_dynamic.in > cylinder_SPH_FEM_3D_symmetry_dynamic.txt
+
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_elastic_static.in > cylinder_SPH_FEM_3D_elastic_static.txt
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_elastic_dynamic.in > cylinder_SPH_FEM_3D_elastic_dynamic.txt
+
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_elastic_dynamic_318.in > cylinder_SPH_FEM_3D_elastic_dynamic_318.txt
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_elastic_dynamic_476.in > cylinder_SPH_FEM_3D_elastic_dynamic_476.txt
+../../../solver/source/GCC/sphcofem < cylinder_SPH_FEM_3D_elastic_dynamic_635.in > cylinder_SPH_FEM_3D_elastic_dynamic_635.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

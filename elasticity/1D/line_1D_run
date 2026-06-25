@@ -1,0 +1,15 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/1D
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < line_1D_tension.in > line_1D_tension.txt
+../../../solver/source/GCC/sphcofem < line_1D_compression.in > line_1D_compression.txt
+../../../solver/source/GCC/sphcofem < line_1D_bending.in > line_1D_bending.txt
+
+../../../solver/source/GCC/sphcofem < line_2D_tension.in > line_2D_tension.txt
+../../../solver/source/GCC/sphcofem < line_2D_compression.in > line_2D_compression.txt
+../../../solver/source/GCC/sphcofem < line_2D_bending.in > line_2D_bending.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

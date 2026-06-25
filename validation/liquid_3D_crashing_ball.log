@@ -1,0 +1,34 @@
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 86 records, usage: 8250576, max: 8250576
+sphcofem: memory OK.
+sphcofem: allocated memory: 8 records, usage: 505976, max: 8954520
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1647: size: 24, ptr: 0x6003b1458
+sphcofem:   ./, sphcofem.c, main, 1641: size: 40, ptr: 0x6003b11c8
+sphcofem:   ./, sphcofem.c, main, 1600: size: 38912, ptr: 0x6003a7368
+sphcofem:   ./, sphcofem.c, main, 1589: size: 466904, ptr: 0x6ffffc00058
+sphcofem:   ./, sphcofem.c, main, 1540: size: 24, ptr: 0x600059108
+sphcofem:   ./, sphcofem.c, main, 1539: size: 24, ptr: 0x600059098
+sphcofem:   ./, sphcofem.c, main, 1538: size: 24, ptr: 0x600059028
+sphcofem:   ./, sphcofem.c, main, 1537: size: 24, ptr: 0x600058fb8
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 8954520, current: 0
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 86 records, usage: 8250576, max: 8250576
+sphcofem: memory OK.
+sphcofem: allocated memory: 8 records, usage: 505976, max: 8954520
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1647: size: 24, ptr: 0xa003796c8
+sphcofem:   ./, sphcofem.c, main, 1641: size: 40, ptr: 0xa00379438
+sphcofem:   ./, sphcofem.c, main, 1600: size: 38912, ptr: 0xa0036f5d8
+sphcofem:   ./, sphcofem.c, main, 1589: size: 466904, ptr: 0x6fffffc00058
+sphcofem:   ./, sphcofem.c, main, 1540: size: 24, ptr: 0xa00021378
+sphcofem:   ./, sphcofem.c, main, 1539: size: 24, ptr: 0xa00021308
+sphcofem:   ./, sphcofem.c, main, 1538: size: 24, ptr: 0xa00021298
+sphcofem:   ./, sphcofem.c, main, 1537: size: 24, ptr: 0xa00021228
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 8954520, current: 0

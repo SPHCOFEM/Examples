@@ -1,0 +1,26 @@
+clear
+start=$(date +%s)
+
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity
+../../solver/source/GCC/sphcofem < test_shear.in > test_shear.txt
+
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/1D
+../../../solver/source/GCC/sphcofem < line_1D_tension.in > line_1D_tension.txt
+../../../solver/source/GCC/sphcofem < line_1D_compression.in > line_1D_compression.txt
+../../../solver/source/GCC/sphcofem < line_1D_bending.in > line_1D_bending.txt
+../../../solver/source/GCC/sphcofem < line_2D_tension.in > line_2D_tension.txt
+../../../solver/source/GCC/sphcofem < line_2D_compression.in > line_2D_compression.txt
+../../../solver/source/GCC/sphcofem < line_2D_bending.in > line_2D_bending.txt
+
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/2D
+../../../solver/source/GCC/sphcofem < square_2D_tension.in > square_2D_tension.txt
+../../../solver/source/GCC/sphcofem < square_2D_compression.in > square_2D_compression.txt
+../../../solver/source/GCC/sphcofem < square_2D_shear.in > square_2D_shear.txt
+
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/3D
+../../../solver/source/GCC/sphcofem < cube_3D_tension.in > cube_3D_tension.txt
+../../../solver/source/GCC/sphcofem < cube_3D_compression.in > cube_3D_compression.txt
+../../../solver/source/GCC/sphcofem < cube_3D_shear.in > cube_3D_shear.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

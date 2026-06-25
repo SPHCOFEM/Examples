@@ -1,0 +1,12 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/3D
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < cylinder_3D_tension.in > cylinder_3D_tension.txt
+../../../solver/source/GCC/sphcofem < cylinder_3D_compression.in > cylinder_3D_compression.txt
+../../../solver/source/GCC/sphcofem < cylinder_3D_shear.in > cylinder_3D_shear.txt
+../../../solver/source/GCC/sphcofem < cylinder_3D_torsion.in > cylinder_3D_torsion.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

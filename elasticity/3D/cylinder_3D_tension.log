@@ -1,0 +1,14 @@
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 106 records, usage: 7746744, max: 7746744
+sphcofem: memory OK.
+sphcofem: allocated memory: 5 records, usage: 469480, max: 10323864
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1589: size: 469352, ptr: 0x6ffffc00058
+sphcofem:   ./, sphcofem.c, main, 1540: size: 32, ptr: 0x600059188
+sphcofem:   ./, sphcofem.c, main, 1539: size: 32, ptr: 0x600059108
+sphcofem:   ./, sphcofem.c, main, 1538: size: 32, ptr: 0x600059088
+sphcofem:   ./, sphcofem.c, main, 1537: size: 32, ptr: 0x600059008
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 10323864, current: 0

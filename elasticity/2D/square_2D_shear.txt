@@ -1,0 +1,804 @@
+---------------
+SPHCOFEM solver
+---------------
+allocating memory ...
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 58 records, usage: 522872, max: 522872
+sphcofem: memory OK.
+
+domain and boundary reading ...
+
+file name
+ -> square_2D_shear.out
+ -> dimension = 2
+ -> termination time = 1.000000
+
+time controls
+ -> saving time interval = 0.050000
+ -> initial time step = 0.100000
+ -> maximum time step = 0.0 (not bounded)
+ -> Courant's number = 0.900000
+ -> stabile time step factor = 0.900000
+
+global acceleration field
+ -> global acceleration field ax = 0.000000
+ -> global acceleration field ay = 0.000000
+ -> global acceleration field az = 0.000000
+
+optimization control
+ -> data check = 1 (on)
+ -> data print = 1 (standard output)
+ -> cycle print = 1
+ -> nearest neighbour search = 1 (nns clustering at beginning)
+ -> nns radius multiplier = 1.000000
+ -> contact frequency = 1
+ -> integration scheme = 1 (central acceleration)
+ -> memory check active = 1 (on)
+
+SPH
+ -> viscosity type = 0 (artificial viscosity only)
+
+ -> artificial viscosity coeffitient alpha = 1.200000
+ -> artificial viscosity coeffitient beta = 0.000000
+ -> artificial viscosity coeffitient eta = 0.100000
+
+ -> artificial stress coeffitient zeta = 0.300000
+ -> artificial stress coeffitient n = 4.000000
+ -> artificial stress coeffitient theta = 0.000000
+
+ -> XSPH = 0 (off)
+ -> XSPH epsilon = 0.000000
+
+FEM
+ -> damping coeffitient c0 = 0.000000
+ -> damping coeffitient c1 = 0.000000
+
+save
+ -> time step = 1 (on)
+ -> particles kinetic energy = 1 (on)
+ -> particles internal energy = 1 (on)
+ -> particles potential energy = 1 (on)
+ -> nodes kinetic energy = 0 (off)
+ -> nodes disipation energy = 0 (off)
+ -> nodes deformation energy = 0 (off)
+ -> nodes potential energy = 0 (off)
+ -> total energy = 1 (on)
+ -> particles velocities = 1 (on)
+ -> particles velocity corrections = 0 (off)
+ -> particles accelerations = 1 (on)
+ -> particles forces = 1 (on)
+ -> particles densities = 1 (on)
+ -> particles changes of densities = 1 (on)
+ -> particles internal energies = 1 (on)
+ -> particles changes of internal energies = 1 (on)
+ -> particles pressures = 1 (on)
+ -> particles sound speeds = 1 (on)
+ -> particles smoothing lenghts = 1 (on)
+ -> particles deviatoric stress tensors = 1 (on)
+ -> particles change of deviatoric stress tensors = 1 (on)
+ -> particles deformation tensors = 1 (on)
+ -> particles rate of deformation tensors = 1 (on)
+ -> particles rotation tensors = 1 (on)
+ -> nodal velocities = 0 (off)
+ -> nodal accelerations = 0 (off)
+ -> nodal forces = 0 (off)
+ -> rigid bodies rotation = 0 (off)
+ -> rigid bodies translational velocity = 0 (off)
+ -> rigid bodies rotational velocity = 0 (off)
+ -> rigid bodies translational acceleration = 0 (off)
+ -> rigid bodies rotational acceleration = 0 (off)
+ -> rigid bodies forces = 0 (off)
+ -> rigid bodies moments = 0 (off)
+ -> contact forces = 0 (off)
+ -> rigid bodies centre of gravity position= 0 (off)
+
+material number 1
+ -> domain = 1
+ -> type: SPS
+ -> density = 860.000000
+ -> shear modulus = 24630.870000
+ -> bulk modulus = 1223333.000000
+ -> initial pressure = 0.000000
+ -> power in equation of state = 1.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+material number 2
+ -> domain = 1
+ -> type: SPS
+ -> density = 860.000000
+ -> shear modulus = 24630.870000
+ -> bulk modulus = 1223333.000000
+ -> initial pressure = 0.000000
+ -> power in equation of state = 1.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+solution ...
+
+ -> 0 functions
+ -> 2 materials
+ -> 0 contacts
+ -> 640 particles
+ -> 0 nodes
+ -> 0 elements
+ -> 0 initial nodal pressures
+ -> 120 initial nodal velocities
+ -> 0 nodal acceleration fields
+ -> 0 nodal forces
+ -> 0 nodal dampings
+ -> 240 nodal boundary conditions
+ -> 0 rigid bodies
+
+cycle = 0, time = 0.000000, dt = not set, ready =   0.00%
+
+ -> saving 0. state at time = 0.000000 ... done
+
+nns: looking for nearest neighbours ...
+
+cycle = 1, time = 0.001721, dt = 0.001721329, ready =   0.17%
+cycle = 2, time = 0.003442, dt = 0.001721042, ready =   0.34%
+cycle = 3, time = 0.005163, dt = 0.001720814, ready =   0.52%
+cycle = 4, time = 0.006884, dt = 0.001720603, ready =   0.69%
+cycle = 5, time = 0.008604, dt = 0.001720414, ready =   0.86%
+cycle = 6, time = 0.010324, dt = 0.001720240, ready =   1.03%
+cycle = 7, time = 0.012045, dt = 0.001720080, ready =   1.20%
+cycle = 8, time = 0.013764, dt = 0.001719934, ready =   1.38%
+cycle = 9, time = 0.015484, dt = 0.001719801, ready =   1.55%
+cycle = 10, time = 0.017204, dt = 0.001719681, ready =   1.72%
+cycle = 11, time = 0.018924, dt = 0.001719573, ready =   1.89%
+cycle = 12, time = 0.020643, dt = 0.001719476, ready =   2.06%
+cycle = 13, time = 0.022362, dt = 0.001719391, ready =   2.24%
+cycle = 14, time = 0.024082, dt = 0.001719315, ready =   2.41%
+cycle = 15, time = 0.025801, dt = 0.001719248, ready =   2.58%
+cycle = 16, time = 0.027520, dt = 0.001719189, ready =   2.75%
+cycle = 17, time = 0.029239, dt = 0.001719138, ready =   2.92%
+cycle = 18, time = 0.030958, dt = 0.001719094, ready =   3.10%
+cycle = 19, time = 0.032677, dt = 0.001719056, ready =   3.27%
+cycle = 20, time = 0.034396, dt = 0.001719025, ready =   3.44%
+cycle = 21, time = 0.036115, dt = 0.001719000, ready =   3.61%
+cycle = 22, time = 0.037834, dt = 0.001718980, ready =   3.78%
+cycle = 23, time = 0.039553, dt = 0.001718965, ready =   3.96%
+cycle = 24, time = 0.041272, dt = 0.001718953, ready =   4.13%
+cycle = 25, time = 0.042991, dt = 0.001718944, ready =   4.30%
+cycle = 26, time = 0.044710, dt = 0.001718937, ready =   4.47%
+cycle = 27, time = 0.046429, dt = 0.001718931, ready =   4.64%
+cycle = 28, time = 0.048148, dt = 0.001718926, ready =   4.81%
+cycle = 29, time = 0.049867, dt = 0.001718920, ready =   4.99%
+
+ -> saving 1. state at time = 0.049867 ... done
+
+cycle = 30, time = 0.051586, dt = 0.001718913, ready =   5.16%
+cycle = 31, time = 0.053305, dt = 0.001718905, ready =   5.33%
+cycle = 32, time = 0.055024, dt = 0.001718894, ready =   5.50%
+cycle = 33, time = 0.056743, dt = 0.001718881, ready =   5.67%
+cycle = 34, time = 0.058461, dt = 0.001718865, ready =   5.85%
+cycle = 35, time = 0.060180, dt = 0.001718848, ready =   6.02%
+cycle = 36, time = 0.061899, dt = 0.001718828, ready =   6.19%
+cycle = 37, time = 0.063618, dt = 0.001718807, ready =   6.36%
+cycle = 38, time = 0.065337, dt = 0.001718785, ready =   6.53%
+cycle = 39, time = 0.067055, dt = 0.001718762, ready =   6.71%
+cycle = 40, time = 0.068774, dt = 0.001718738, ready =   6.88%
+cycle = 41, time = 0.070493, dt = 0.001718715, ready =   7.05%
+cycle = 42, time = 0.072212, dt = 0.001718691, ready =   7.22%
+cycle = 43, time = 0.073930, dt = 0.001718668, ready =   7.39%
+cycle = 44, time = 0.075649, dt = 0.001718644, ready =   7.56%
+cycle = 45, time = 0.077368, dt = 0.001718621, ready =   7.74%
+cycle = 46, time = 0.079086, dt = 0.001718598, ready =   7.91%
+cycle = 47, time = 0.080805, dt = 0.001718576, ready =   8.08%
+cycle = 48, time = 0.082523, dt = 0.001718555, ready =   8.25%
+cycle = 49, time = 0.084242, dt = 0.001718533, ready =   8.42%
+cycle = 50, time = 0.085960, dt = 0.001718512, ready =   8.60%
+cycle = 51, time = 0.087679, dt = 0.001718492, ready =   8.77%
+cycle = 52, time = 0.089397, dt = 0.001718472, ready =   8.94%
+cycle = 53, time = 0.091116, dt = 0.001718452, ready =   9.11%
+cycle = 54, time = 0.092834, dt = 0.001718433, ready =   9.28%
+cycle = 55, time = 0.094553, dt = 0.001718414, ready =   9.46%
+cycle = 56, time = 0.096271, dt = 0.001718395, ready =   9.63%
+cycle = 57, time = 0.097989, dt = 0.001718376, ready =   9.80%
+cycle = 58, time = 0.099708, dt = 0.001718358, ready =   9.97%
+
+ -> saving 2. state at time = 0.099708 ... done
+
+cycle = 59, time = 0.101426, dt = 0.001718341, ready =  10.14%
+cycle = 60, time = 0.103144, dt = 0.001718324, ready =  10.31%
+cycle = 61, time = 0.104863, dt = 0.001718308, ready =  10.49%
+cycle = 62, time = 0.106581, dt = 0.001718292, ready =  10.66%
+cycle = 63, time = 0.108299, dt = 0.001718276, ready =  10.83%
+cycle = 64, time = 0.110018, dt = 0.001718261, ready =  11.00%
+cycle = 65, time = 0.111736, dt = 0.001718247, ready =  11.17%
+cycle = 66, time = 0.113454, dt = 0.001718233, ready =  11.35%
+cycle = 67, time = 0.115172, dt = 0.001718219, ready =  11.52%
+cycle = 68, time = 0.116890, dt = 0.001718206, ready =  11.69%
+cycle = 69, time = 0.118609, dt = 0.001718193, ready =  11.86%
+cycle = 70, time = 0.120327, dt = 0.001718180, ready =  12.03%
+cycle = 71, time = 0.122045, dt = 0.001718167, ready =  12.20%
+cycle = 72, time = 0.123763, dt = 0.001718154, ready =  12.38%
+cycle = 73, time = 0.125481, dt = 0.001718142, ready =  12.55%
+cycle = 74, time = 0.127199, dt = 0.001718130, ready =  12.72%
+cycle = 75, time = 0.128918, dt = 0.001718118, ready =  12.89%
+cycle = 76, time = 0.130636, dt = 0.001718106, ready =  13.06%
+cycle = 77, time = 0.132354, dt = 0.001718094, ready =  13.24%
+cycle = 78, time = 0.134072, dt = 0.001718083, ready =  13.41%
+cycle = 79, time = 0.135790, dt = 0.001718072, ready =  13.58%
+cycle = 80, time = 0.137508, dt = 0.001718062, ready =  13.75%
+cycle = 81, time = 0.139226, dt = 0.001718052, ready =  13.92%
+cycle = 82, time = 0.140944, dt = 0.001718042, ready =  14.09%
+cycle = 83, time = 0.142662, dt = 0.001718032, ready =  14.27%
+cycle = 84, time = 0.144380, dt = 0.001718023, ready =  14.44%
+cycle = 85, time = 0.146098, dt = 0.001718014, ready =  14.61%
+cycle = 86, time = 0.147816, dt = 0.001718006, ready =  14.78%
+cycle = 87, time = 0.149534, dt = 0.001717998, ready =  14.95%
+
+ -> saving 3. state at time = 0.149534 ... done
+
+cycle = 88, time = 0.151252, dt = 0.001717991, ready =  15.13%
+cycle = 89, time = 0.152970, dt = 0.001717984, ready =  15.30%
+cycle = 90, time = 0.154688, dt = 0.001717978, ready =  15.47%
+cycle = 91, time = 0.156406, dt = 0.001717972, ready =  15.64%
+cycle = 92, time = 0.158124, dt = 0.001717967, ready =  15.81%
+cycle = 93, time = 0.159842, dt = 0.001717962, ready =  15.98%
+cycle = 94, time = 0.161560, dt = 0.001717958, ready =  16.16%
+cycle = 95, time = 0.163278, dt = 0.001717955, ready =  16.33%
+cycle = 96, time = 0.164996, dt = 0.001717952, ready =  16.50%
+cycle = 97, time = 0.166714, dt = 0.001717950, ready =  16.67%
+cycle = 98, time = 0.168432, dt = 0.001717948, ready =  16.84%
+cycle = 99, time = 0.170150, dt = 0.001717948, ready =  17.01%
+cycle = 100, time = 0.171868, dt = 0.001717947, ready =  17.19%
+cycle = 101, time = 0.173586, dt = 0.001717947, ready =  17.36%
+cycle = 102, time = 0.175304, dt = 0.001717947, ready =  17.53%
+cycle = 103, time = 0.177021, dt = 0.001717947, ready =  17.70%
+cycle = 104, time = 0.178739, dt = 0.001717947, ready =  17.87%
+cycle = 105, time = 0.180457, dt = 0.001717947, ready =  18.05%
+cycle = 106, time = 0.182175, dt = 0.001717947, ready =  18.22%
+cycle = 107, time = 0.183893, dt = 0.001717947, ready =  18.39%
+cycle = 108, time = 0.185611, dt = 0.001717947, ready =  18.56%
+cycle = 109, time = 0.187329, dt = 0.001717947, ready =  18.73%
+cycle = 110, time = 0.189047, dt = 0.001717947, ready =  18.90%
+cycle = 111, time = 0.190765, dt = 0.001717947, ready =  19.08%
+cycle = 112, time = 0.192483, dt = 0.001717947, ready =  19.25%
+cycle = 113, time = 0.194201, dt = 0.001717947, ready =  19.42%
+cycle = 114, time = 0.195919, dt = 0.001717947, ready =  19.59%
+cycle = 115, time = 0.197637, dt = 0.001717947, ready =  19.76%
+cycle = 116, time = 0.199355, dt = 0.001717947, ready =  19.94%
+
+ -> saving 4. state at time = 0.199355 ... done
+
+cycle = 117, time = 0.201073, dt = 0.001717947, ready =  20.11%
+cycle = 118, time = 0.202791, dt = 0.001717947, ready =  20.28%
+cycle = 119, time = 0.204509, dt = 0.001717947, ready =  20.45%
+cycle = 120, time = 0.206227, dt = 0.001717947, ready =  20.62%
+cycle = 121, time = 0.207945, dt = 0.001717947, ready =  20.79%
+cycle = 122, time = 0.209662, dt = 0.001717947, ready =  20.97%
+cycle = 123, time = 0.211380, dt = 0.001717947, ready =  21.14%
+cycle = 124, time = 0.213098, dt = 0.001717947, ready =  21.31%
+cycle = 125, time = 0.214816, dt = 0.001717947, ready =  21.48%
+cycle = 126, time = 0.216534, dt = 0.001717947, ready =  21.65%
+cycle = 127, time = 0.218252, dt = 0.001717947, ready =  21.83%
+cycle = 128, time = 0.219970, dt = 0.001717947, ready =  22.00%
+cycle = 129, time = 0.221688, dt = 0.001717947, ready =  22.17%
+cycle = 130, time = 0.223406, dt = 0.001717947, ready =  22.34%
+cycle = 131, time = 0.225124, dt = 0.001717947, ready =  22.51%
+cycle = 132, time = 0.226842, dt = 0.001717942, ready =  22.68%
+cycle = 133, time = 0.228560, dt = 0.001717887, ready =  22.86%
+cycle = 134, time = 0.230278, dt = 0.001717832, ready =  23.03%
+cycle = 135, time = 0.231995, dt = 0.001717778, ready =  23.20%
+cycle = 136, time = 0.233713, dt = 0.001717723, ready =  23.37%
+cycle = 137, time = 0.235431, dt = 0.001717670, ready =  23.54%
+cycle = 138, time = 0.237148, dt = 0.001717616, ready =  23.71%
+cycle = 139, time = 0.238866, dt = 0.001717563, ready =  23.89%
+cycle = 140, time = 0.240584, dt = 0.001717510, ready =  24.06%
+cycle = 141, time = 0.242301, dt = 0.001717458, ready =  24.23%
+cycle = 142, time = 0.244018, dt = 0.001717406, ready =  24.40%
+cycle = 143, time = 0.245736, dt = 0.001717355, ready =  24.57%
+cycle = 144, time = 0.247453, dt = 0.001717304, ready =  24.75%
+cycle = 145, time = 0.249170, dt = 0.001717254, ready =  24.92%
+
+ -> saving 5. state at time = 0.249170 ... done
+
+cycle = 146, time = 0.250887, dt = 0.001717204, ready =  25.09%
+cycle = 147, time = 0.252605, dt = 0.001717154, ready =  25.26%
+cycle = 148, time = 0.254322, dt = 0.001717105, ready =  25.43%
+cycle = 149, time = 0.256039, dt = 0.001717057, ready =  25.60%
+cycle = 150, time = 0.257756, dt = 0.001717009, ready =  25.78%
+cycle = 151, time = 0.259473, dt = 0.001716961, ready =  25.95%
+cycle = 152, time = 0.261190, dt = 0.001716914, ready =  26.12%
+cycle = 153, time = 0.262907, dt = 0.001716868, ready =  26.29%
+cycle = 154, time = 0.264623, dt = 0.001716822, ready =  26.46%
+cycle = 155, time = 0.266340, dt = 0.001716776, ready =  26.63%
+cycle = 156, time = 0.268057, dt = 0.001716731, ready =  26.81%
+cycle = 157, time = 0.269774, dt = 0.001716687, ready =  26.98%
+cycle = 158, time = 0.271490, dt = 0.001716643, ready =  27.15%
+cycle = 159, time = 0.273207, dt = 0.001716600, ready =  27.32%
+cycle = 160, time = 0.274923, dt = 0.001716557, ready =  27.49%
+cycle = 161, time = 0.276640, dt = 0.001716515, ready =  27.66%
+cycle = 162, time = 0.278356, dt = 0.001716473, ready =  27.84%
+cycle = 163, time = 0.280073, dt = 0.001716432, ready =  28.01%
+cycle = 164, time = 0.281789, dt = 0.001716392, ready =  28.18%
+cycle = 165, time = 0.283506, dt = 0.001716352, ready =  28.35%
+cycle = 166, time = 0.285222, dt = 0.001716313, ready =  28.52%
+cycle = 167, time = 0.286938, dt = 0.001716274, ready =  28.69%
+cycle = 168, time = 0.288654, dt = 0.001716236, ready =  28.87%
+cycle = 169, time = 0.290371, dt = 0.001716199, ready =  29.04%
+cycle = 170, time = 0.292087, dt = 0.001716162, ready =  29.21%
+cycle = 171, time = 0.293803, dt = 0.001716126, ready =  29.38%
+cycle = 172, time = 0.295519, dt = 0.001716091, ready =  29.55%
+cycle = 173, time = 0.297235, dt = 0.001716056, ready =  29.72%
+cycle = 174, time = 0.298951, dt = 0.001716022, ready =  29.90%
+
+ -> saving 6. state at time = 0.298951 ... done
+
+cycle = 175, time = 0.300667, dt = 0.001715988, ready =  30.07%
+cycle = 176, time = 0.302383, dt = 0.001715955, ready =  30.24%
+cycle = 177, time = 0.304099, dt = 0.001715923, ready =  30.41%
+cycle = 178, time = 0.305815, dt = 0.001715892, ready =  30.58%
+cycle = 179, time = 0.307531, dt = 0.001715861, ready =  30.75%
+cycle = 180, time = 0.309246, dt = 0.001715831, ready =  30.92%
+cycle = 181, time = 0.310962, dt = 0.001715801, ready =  31.10%
+cycle = 182, time = 0.312678, dt = 0.001715772, ready =  31.27%
+cycle = 183, time = 0.314394, dt = 0.001715744, ready =  31.44%
+cycle = 184, time = 0.316109, dt = 0.001715716, ready =  31.61%
+cycle = 185, time = 0.317825, dt = 0.001715690, ready =  31.78%
+cycle = 186, time = 0.319541, dt = 0.001715663, ready =  31.95%
+cycle = 187, time = 0.321256, dt = 0.001715638, ready =  32.13%
+cycle = 188, time = 0.322972, dt = 0.001715613, ready =  32.30%
+cycle = 189, time = 0.324688, dt = 0.001715588, ready =  32.47%
+cycle = 190, time = 0.326403, dt = 0.001715564, ready =  32.64%
+cycle = 191, time = 0.328119, dt = 0.001715541, ready =  32.81%
+cycle = 192, time = 0.329834, dt = 0.001715518, ready =  32.98%
+cycle = 193, time = 0.331550, dt = 0.001715496, ready =  33.15%
+cycle = 194, time = 0.333265, dt = 0.001715475, ready =  33.33%
+cycle = 195, time = 0.334981, dt = 0.001715454, ready =  33.50%
+cycle = 196, time = 0.336696, dt = 0.001715433, ready =  33.67%
+cycle = 197, time = 0.338412, dt = 0.001715413, ready =  33.84%
+cycle = 198, time = 0.340127, dt = 0.001715394, ready =  34.01%
+cycle = 199, time = 0.341842, dt = 0.001715375, ready =  34.18%
+cycle = 200, time = 0.343558, dt = 0.001715357, ready =  34.36%
+cycle = 201, time = 0.345273, dt = 0.001715340, ready =  34.53%
+cycle = 202, time = 0.346988, dt = 0.001715322, ready =  34.70%
+cycle = 203, time = 0.348704, dt = 0.001715306, ready =  34.87%
+
+ -> saving 7. state at time = 0.348704 ... done
+
+cycle = 204, time = 0.350419, dt = 0.001715290, ready =  35.04%
+cycle = 205, time = 0.352134, dt = 0.001715274, ready =  35.21%
+cycle = 206, time = 0.353850, dt = 0.001715259, ready =  35.38%
+cycle = 207, time = 0.355565, dt = 0.001715245, ready =  35.56%
+cycle = 208, time = 0.357280, dt = 0.001715231, ready =  35.73%
+cycle = 209, time = 0.358995, dt = 0.001715217, ready =  35.90%
+cycle = 210, time = 0.360710, dt = 0.001715204, ready =  36.07%
+cycle = 211, time = 0.362426, dt = 0.001715192, ready =  36.24%
+cycle = 212, time = 0.364141, dt = 0.001715180, ready =  36.41%
+cycle = 213, time = 0.365856, dt = 0.001715169, ready =  36.59%
+cycle = 214, time = 0.367571, dt = 0.001715158, ready =  36.76%
+cycle = 215, time = 0.369286, dt = 0.001715147, ready =  36.93%
+cycle = 216, time = 0.371001, dt = 0.001715137, ready =  37.10%
+cycle = 217, time = 0.372717, dt = 0.001715128, ready =  37.27%
+cycle = 218, time = 0.374432, dt = 0.001715119, ready =  37.44%
+cycle = 219, time = 0.376147, dt = 0.001715110, ready =  37.61%
+cycle = 220, time = 0.377862, dt = 0.001715102, ready =  37.79%
+cycle = 221, time = 0.379577, dt = 0.001715094, ready =  37.96%
+cycle = 222, time = 0.381292, dt = 0.001715087, ready =  38.13%
+cycle = 223, time = 0.383007, dt = 0.001715081, ready =  38.30%
+cycle = 224, time = 0.384722, dt = 0.001715074, ready =  38.47%
+cycle = 225, time = 0.386437, dt = 0.001715068, ready =  38.64%
+cycle = 226, time = 0.388152, dt = 0.001715063, ready =  38.82%
+cycle = 227, time = 0.389867, dt = 0.001715058, ready =  38.99%
+cycle = 228, time = 0.391582, dt = 0.001715053, ready =  39.16%
+cycle = 229, time = 0.393297, dt = 0.001715048, ready =  39.33%
+cycle = 230, time = 0.395013, dt = 0.001715044, ready =  39.50%
+cycle = 231, time = 0.396728, dt = 0.001715040, ready =  39.67%
+cycle = 232, time = 0.398443, dt = 0.001715037, ready =  39.84%
+
+ -> saving 8. state at time = 0.398443 ... done
+
+cycle = 233, time = 0.400158, dt = 0.001715033, ready =  40.02%
+cycle = 234, time = 0.401873, dt = 0.001715031, ready =  40.19%
+cycle = 235, time = 0.403588, dt = 0.001715028, ready =  40.36%
+cycle = 236, time = 0.405303, dt = 0.001715025, ready =  40.53%
+cycle = 237, time = 0.407018, dt = 0.001715023, ready =  40.70%
+cycle = 238, time = 0.408733, dt = 0.001715021, ready =  40.87%
+cycle = 239, time = 0.410448, dt = 0.001715019, ready =  41.04%
+cycle = 240, time = 0.412163, dt = 0.001715017, ready =  41.22%
+cycle = 241, time = 0.413878, dt = 0.001715016, ready =  41.39%
+cycle = 242, time = 0.415593, dt = 0.001715014, ready =  41.56%
+cycle = 243, time = 0.417308, dt = 0.001715013, ready =  41.73%
+cycle = 244, time = 0.419023, dt = 0.001715012, ready =  41.90%
+cycle = 245, time = 0.420738, dt = 0.001715011, ready =  42.07%
+cycle = 246, time = 0.422453, dt = 0.001715010, ready =  42.25%
+cycle = 247, time = 0.424168, dt = 0.001715009, ready =  42.42%
+cycle = 248, time = 0.425883, dt = 0.001715008, ready =  42.59%
+cycle = 249, time = 0.427598, dt = 0.001715007, ready =  42.76%
+cycle = 250, time = 0.429313, dt = 0.001715006, ready =  42.93%
+cycle = 251, time = 0.431028, dt = 0.001715005, ready =  43.10%
+cycle = 252, time = 0.432743, dt = 0.001715004, ready =  43.27%
+cycle = 253, time = 0.434458, dt = 0.001715003, ready =  43.45%
+cycle = 254, time = 0.436173, dt = 0.001715001, ready =  43.62%
+cycle = 255, time = 0.437888, dt = 0.001715000, ready =  43.79%
+cycle = 256, time = 0.439603, dt = 0.001714999, ready =  43.96%
+cycle = 257, time = 0.441318, dt = 0.001714997, ready =  44.13%
+cycle = 258, time = 0.443033, dt = 0.001714996, ready =  44.30%
+cycle = 259, time = 0.444748, dt = 0.001714969, ready =  44.47%
+cycle = 260, time = 0.446463, dt = 0.001714926, ready =  44.65%
+cycle = 261, time = 0.448178, dt = 0.001714883, ready =  44.82%
+cycle = 262, time = 0.449893, dt = 0.001714840, ready =  44.99%
+
+ -> saving 9. state at time = 0.449893 ... done
+
+cycle = 263, time = 0.451607, dt = 0.001714797, ready =  45.16%
+cycle = 264, time = 0.453322, dt = 0.001714754, ready =  45.33%
+cycle = 265, time = 0.455037, dt = 0.001714712, ready =  45.50%
+cycle = 266, time = 0.456751, dt = 0.001714670, ready =  45.68%
+cycle = 267, time = 0.458466, dt = 0.001714627, ready =  45.85%
+cycle = 268, time = 0.460181, dt = 0.001714585, ready =  46.02%
+cycle = 269, time = 0.461895, dt = 0.001714544, ready =  46.19%
+cycle = 270, time = 0.463610, dt = 0.001714502, ready =  46.36%
+cycle = 271, time = 0.465324, dt = 0.001714461, ready =  46.53%
+cycle = 272, time = 0.467039, dt = 0.001714419, ready =  46.70%
+cycle = 273, time = 0.468753, dt = 0.001714379, ready =  46.88%
+cycle = 274, time = 0.470467, dt = 0.001714338, ready =  47.05%
+cycle = 275, time = 0.472182, dt = 0.001714297, ready =  47.22%
+cycle = 276, time = 0.473896, dt = 0.001714257, ready =  47.39%
+cycle = 277, time = 0.475610, dt = 0.001714217, ready =  47.56%
+cycle = 278, time = 0.477324, dt = 0.001714177, ready =  47.73%
+cycle = 279, time = 0.479038, dt = 0.001714138, ready =  47.90%
+cycle = 280, time = 0.480752, dt = 0.001714099, ready =  48.08%
+cycle = 281, time = 0.482467, dt = 0.001714060, ready =  48.25%
+cycle = 282, time = 0.484181, dt = 0.001714022, ready =  48.42%
+cycle = 283, time = 0.485895, dt = 0.001713984, ready =  48.59%
+cycle = 284, time = 0.487608, dt = 0.001713946, ready =  48.76%
+cycle = 285, time = 0.489322, dt = 0.001713908, ready =  48.93%
+cycle = 286, time = 0.491036, dt = 0.001713871, ready =  49.10%
+cycle = 287, time = 0.492750, dt = 0.001713834, ready =  49.28%
+cycle = 288, time = 0.494464, dt = 0.001713798, ready =  49.45%
+cycle = 289, time = 0.496178, dt = 0.001713762, ready =  49.62%
+cycle = 290, time = 0.497891, dt = 0.001713726, ready =  49.79%
+cycle = 291, time = 0.499605, dt = 0.001713691, ready =  49.96%
+
+ -> saving 10. state at time = 0.499605 ... done
+
+cycle = 292, time = 0.501319, dt = 0.001713656, ready =  50.13%
+cycle = 293, time = 0.503032, dt = 0.001713621, ready =  50.30%
+cycle = 294, time = 0.504746, dt = 0.001713587, ready =  50.47%
+cycle = 295, time = 0.506460, dt = 0.001713553, ready =  50.65%
+cycle = 296, time = 0.508173, dt = 0.001713519, ready =  50.82%
+cycle = 297, time = 0.509887, dt = 0.001713486, ready =  50.99%
+cycle = 298, time = 0.511600, dt = 0.001713454, ready =  51.16%
+cycle = 299, time = 0.513313, dt = 0.001713422, ready =  51.33%
+cycle = 300, time = 0.515027, dt = 0.001713390, ready =  51.50%
+cycle = 301, time = 0.516740, dt = 0.001713358, ready =  51.67%
+cycle = 302, time = 0.518453, dt = 0.001713327, ready =  51.85%
+cycle = 303, time = 0.520167, dt = 0.001713297, ready =  52.02%
+cycle = 304, time = 0.521880, dt = 0.001713267, ready =  52.19%
+cycle = 305, time = 0.523593, dt = 0.001713237, ready =  52.36%
+cycle = 306, time = 0.525306, dt = 0.001713208, ready =  52.53%
+cycle = 307, time = 0.527020, dt = 0.001713179, ready =  52.70%
+cycle = 308, time = 0.528733, dt = 0.001713151, ready =  52.87%
+cycle = 309, time = 0.530446, dt = 0.001713123, ready =  53.04%
+cycle = 310, time = 0.532159, dt = 0.001713096, ready =  53.22%
+cycle = 311, time = 0.533872, dt = 0.001713069, ready =  53.39%
+cycle = 312, time = 0.535585, dt = 0.001713042, ready =  53.56%
+cycle = 313, time = 0.537298, dt = 0.001713016, ready =  53.73%
+cycle = 314, time = 0.539011, dt = 0.001712991, ready =  53.90%
+cycle = 315, time = 0.540724, dt = 0.001712966, ready =  54.07%
+cycle = 316, time = 0.542437, dt = 0.001712941, ready =  54.24%
+cycle = 317, time = 0.544150, dt = 0.001712917, ready =  54.41%
+cycle = 318, time = 0.545863, dt = 0.001712893, ready =  54.59%
+cycle = 319, time = 0.547576, dt = 0.001712870, ready =  54.76%
+cycle = 320, time = 0.549289, dt = 0.001712847, ready =  54.93%
+
+ -> saving 11. state at time = 0.549289 ... done
+
+cycle = 321, time = 0.551001, dt = 0.001712825, ready =  55.10%
+cycle = 322, time = 0.552714, dt = 0.001712803, ready =  55.27%
+cycle = 323, time = 0.554427, dt = 0.001712782, ready =  55.44%
+cycle = 324, time = 0.556140, dt = 0.001712761, ready =  55.61%
+cycle = 325, time = 0.557852, dt = 0.001712740, ready =  55.79%
+cycle = 326, time = 0.559565, dt = 0.001712720, ready =  55.96%
+cycle = 327, time = 0.561278, dt = 0.001712700, ready =  56.13%
+cycle = 328, time = 0.562991, dt = 0.001712681, ready =  56.30%
+cycle = 329, time = 0.564703, dt = 0.001712662, ready =  56.47%
+cycle = 330, time = 0.566416, dt = 0.001712644, ready =  56.64%
+cycle = 331, time = 0.568129, dt = 0.001712626, ready =  56.81%
+cycle = 332, time = 0.569841, dt = 0.001712609, ready =  56.98%
+cycle = 333, time = 0.571554, dt = 0.001712592, ready =  57.16%
+cycle = 334, time = 0.573266, dt = 0.001712575, ready =  57.33%
+cycle = 335, time = 0.574979, dt = 0.001712559, ready =  57.50%
+cycle = 336, time = 0.576691, dt = 0.001712543, ready =  57.67%
+cycle = 337, time = 0.578404, dt = 0.001712527, ready =  57.84%
+cycle = 338, time = 0.580116, dt = 0.001712512, ready =  58.01%
+cycle = 339, time = 0.581829, dt = 0.001712497, ready =  58.18%
+cycle = 340, time = 0.583541, dt = 0.001712483, ready =  58.35%
+cycle = 341, time = 0.585254, dt = 0.001712469, ready =  58.53%
+cycle = 342, time = 0.586966, dt = 0.001712455, ready =  58.70%
+cycle = 343, time = 0.588679, dt = 0.001712442, ready =  58.87%
+cycle = 344, time = 0.590391, dt = 0.001712429, ready =  59.04%
+cycle = 345, time = 0.592104, dt = 0.001712416, ready =  59.21%
+cycle = 346, time = 0.593816, dt = 0.001712404, ready =  59.38%
+cycle = 347, time = 0.595528, dt = 0.001712392, ready =  59.55%
+cycle = 348, time = 0.597241, dt = 0.001712380, ready =  59.72%
+cycle = 349, time = 0.598953, dt = 0.001712369, ready =  59.90%
+
+ -> saving 12. state at time = 0.598953 ... done
+
+cycle = 350, time = 0.600666, dt = 0.001712358, ready =  60.07%
+cycle = 351, time = 0.602378, dt = 0.001712347, ready =  60.24%
+cycle = 352, time = 0.604090, dt = 0.001712336, ready =  60.41%
+cycle = 353, time = 0.605803, dt = 0.001712326, ready =  60.58%
+cycle = 354, time = 0.607515, dt = 0.001712316, ready =  60.75%
+cycle = 355, time = 0.609227, dt = 0.001712306, ready =  60.92%
+cycle = 356, time = 0.610939, dt = 0.001712297, ready =  61.09%
+cycle = 357, time = 0.612652, dt = 0.001712287, ready =  61.27%
+cycle = 358, time = 0.614364, dt = 0.001712278, ready =  61.44%
+cycle = 359, time = 0.616076, dt = 0.001712269, ready =  61.61%
+cycle = 360, time = 0.617789, dt = 0.001712260, ready =  61.78%
+cycle = 361, time = 0.619501, dt = 0.001712252, ready =  61.95%
+cycle = 362, time = 0.621213, dt = 0.001712244, ready =  62.12%
+cycle = 363, time = 0.622925, dt = 0.001712235, ready =  62.29%
+cycle = 364, time = 0.624638, dt = 0.001712227, ready =  62.46%
+cycle = 365, time = 0.626350, dt = 0.001712220, ready =  62.63%
+cycle = 366, time = 0.628062, dt = 0.001712212, ready =  62.81%
+cycle = 367, time = 0.629774, dt = 0.001712204, ready =  62.98%
+cycle = 368, time = 0.631486, dt = 0.001712197, ready =  63.15%
+cycle = 369, time = 0.633199, dt = 0.001712190, ready =  63.32%
+cycle = 370, time = 0.634911, dt = 0.001712183, ready =  63.49%
+cycle = 371, time = 0.636623, dt = 0.001712175, ready =  63.66%
+cycle = 372, time = 0.638335, dt = 0.001712168, ready =  63.83%
+cycle = 373, time = 0.640047, dt = 0.001712162, ready =  64.00%
+cycle = 374, time = 0.641759, dt = 0.001712155, ready =  64.18%
+cycle = 375, time = 0.643472, dt = 0.001712148, ready =  64.35%
+cycle = 376, time = 0.645184, dt = 0.001712141, ready =  64.52%
+cycle = 377, time = 0.646896, dt = 0.001712135, ready =  64.69%
+cycle = 378, time = 0.648608, dt = 0.001712128, ready =  64.86%
+
+ -> saving 13. state at time = 0.648608 ... done
+
+cycle = 379, time = 0.650320, dt = 0.001712121, ready =  65.03%
+cycle = 380, time = 0.652032, dt = 0.001712114, ready =  65.20%
+cycle = 381, time = 0.653744, dt = 0.001712108, ready =  65.37%
+cycle = 382, time = 0.655456, dt = 0.001712101, ready =  65.55%
+cycle = 383, time = 0.657168, dt = 0.001712094, ready =  65.72%
+cycle = 384, time = 0.658881, dt = 0.001712087, ready =  65.89%
+cycle = 385, time = 0.660593, dt = 0.001712080, ready =  66.06%
+cycle = 386, time = 0.662305, dt = 0.001712073, ready =  66.23%
+cycle = 387, time = 0.664017, dt = 0.001712042, ready =  66.40%
+cycle = 388, time = 0.665729, dt = 0.001712004, ready =  66.57%
+cycle = 389, time = 0.667441, dt = 0.001711967, ready =  66.74%
+cycle = 390, time = 0.669153, dt = 0.001711930, ready =  66.92%
+cycle = 391, time = 0.670865, dt = 0.001711893, ready =  67.09%
+cycle = 392, time = 0.672576, dt = 0.001711856, ready =  67.26%
+cycle = 393, time = 0.674288, dt = 0.001711820, ready =  67.43%
+cycle = 394, time = 0.676000, dt = 0.001711783, ready =  67.60%
+cycle = 395, time = 0.677712, dt = 0.001711747, ready =  67.77%
+cycle = 396, time = 0.679423, dt = 0.001711711, ready =  67.94%
+cycle = 397, time = 0.681135, dt = 0.001711674, ready =  68.11%
+cycle = 398, time = 0.682847, dt = 0.001711638, ready =  68.28%
+cycle = 399, time = 0.684558, dt = 0.001711603, ready =  68.46%
+cycle = 400, time = 0.686270, dt = 0.001711567, ready =  68.63%
+cycle = 401, time = 0.687981, dt = 0.001711532, ready =  68.80%
+cycle = 402, time = 0.689693, dt = 0.001711496, ready =  68.97%
+cycle = 403, time = 0.691404, dt = 0.001711461, ready =  69.14%
+cycle = 404, time = 0.693116, dt = 0.001711426, ready =  69.31%
+cycle = 405, time = 0.694827, dt = 0.001711392, ready =  69.48%
+cycle = 406, time = 0.696539, dt = 0.001711357, ready =  69.65%
+cycle = 407, time = 0.698250, dt = 0.001711323, ready =  69.82%
+cycle = 408, time = 0.699961, dt = 0.001711289, ready =  70.00%
+
+ -> saving 14. state at time = 0.699961 ... done
+
+cycle = 409, time = 0.701672, dt = 0.001711256, ready =  70.17%
+cycle = 410, time = 0.703384, dt = 0.001711222, ready =  70.34%
+cycle = 411, time = 0.705095, dt = 0.001711189, ready =  70.51%
+cycle = 412, time = 0.706806, dt = 0.001711156, ready =  70.68%
+cycle = 413, time = 0.708517, dt = 0.001711123, ready =  70.85%
+cycle = 414, time = 0.710228, dt = 0.001711091, ready =  71.02%
+cycle = 415, time = 0.711939, dt = 0.001711059, ready =  71.19%
+cycle = 416, time = 0.713650, dt = 0.001711027, ready =  71.37%
+cycle = 417, time = 0.715361, dt = 0.001710995, ready =  71.54%
+cycle = 418, time = 0.717072, dt = 0.001710964, ready =  71.71%
+cycle = 419, time = 0.718783, dt = 0.001710933, ready =  71.88%
+cycle = 420, time = 0.720494, dt = 0.001710902, ready =  72.05%
+cycle = 421, time = 0.722205, dt = 0.001710872, ready =  72.22%
+cycle = 422, time = 0.723916, dt = 0.001710842, ready =  72.39%
+cycle = 423, time = 0.725627, dt = 0.001710812, ready =  72.56%
+cycle = 424, time = 0.727337, dt = 0.001710782, ready =  72.73%
+cycle = 425, time = 0.729048, dt = 0.001710753, ready =  72.90%
+cycle = 426, time = 0.730759, dt = 0.001710724, ready =  73.08%
+cycle = 427, time = 0.732470, dt = 0.001710696, ready =  73.25%
+cycle = 428, time = 0.734180, dt = 0.001710668, ready =  73.42%
+cycle = 429, time = 0.735891, dt = 0.001710640, ready =  73.59%
+cycle = 430, time = 0.737602, dt = 0.001710612, ready =  73.76%
+cycle = 431, time = 0.739312, dt = 0.001710585, ready =  73.93%
+cycle = 432, time = 0.741023, dt = 0.001710558, ready =  74.10%
+cycle = 433, time = 0.742733, dt = 0.001710532, ready =  74.27%
+cycle = 434, time = 0.744444, dt = 0.001710506, ready =  74.44%
+cycle = 435, time = 0.746154, dt = 0.001710480, ready =  74.62%
+cycle = 436, time = 0.747865, dt = 0.001710455, ready =  74.79%
+cycle = 437, time = 0.749575, dt = 0.001710430, ready =  74.96%
+
+ -> saving 15. state at time = 0.749575 ... done
+
+cycle = 438, time = 0.751285, dt = 0.001710405, ready =  75.13%
+cycle = 439, time = 0.752996, dt = 0.001710381, ready =  75.30%
+cycle = 440, time = 0.754706, dt = 0.001710356, ready =  75.47%
+cycle = 441, time = 0.756417, dt = 0.001710333, ready =  75.64%
+cycle = 442, time = 0.758127, dt = 0.001710309, ready =  75.81%
+cycle = 443, time = 0.759837, dt = 0.001710286, ready =  75.98%
+cycle = 444, time = 0.761547, dt = 0.001710264, ready =  76.15%
+cycle = 445, time = 0.763258, dt = 0.001710241, ready =  76.33%
+cycle = 446, time = 0.764968, dt = 0.001710219, ready =  76.50%
+cycle = 447, time = 0.766678, dt = 0.001710198, ready =  76.67%
+cycle = 448, time = 0.768388, dt = 0.001710176, ready =  76.84%
+cycle = 449, time = 0.770098, dt = 0.001710155, ready =  77.01%
+cycle = 450, time = 0.771809, dt = 0.001710135, ready =  77.18%
+cycle = 451, time = 0.773519, dt = 0.001710114, ready =  77.35%
+cycle = 452, time = 0.775229, dt = 0.001710094, ready =  77.52%
+cycle = 453, time = 0.776939, dt = 0.001710075, ready =  77.69%
+cycle = 454, time = 0.778649, dt = 0.001710055, ready =  77.86%
+cycle = 455, time = 0.780359, dt = 0.001710036, ready =  78.04%
+cycle = 456, time = 0.782069, dt = 0.001710018, ready =  78.21%
+cycle = 457, time = 0.783779, dt = 0.001709999, ready =  78.38%
+cycle = 458, time = 0.785489, dt = 0.001709981, ready =  78.55%
+cycle = 459, time = 0.787199, dt = 0.001709963, ready =  78.72%
+cycle = 460, time = 0.788909, dt = 0.001709946, ready =  78.89%
+cycle = 461, time = 0.790619, dt = 0.001709929, ready =  79.06%
+cycle = 462, time = 0.792329, dt = 0.001709912, ready =  79.23%
+cycle = 463, time = 0.794039, dt = 0.001709895, ready =  79.40%
+cycle = 464, time = 0.795748, dt = 0.001709879, ready =  79.57%
+cycle = 465, time = 0.797458, dt = 0.001709862, ready =  79.75%
+cycle = 466, time = 0.799168, dt = 0.001709847, ready =  79.92%
+
+ -> saving 16. state at time = 0.799168 ... done
+
+cycle = 467, time = 0.800878, dt = 0.001709831, ready =  80.09%
+cycle = 468, time = 0.802588, dt = 0.001709815, ready =  80.26%
+cycle = 469, time = 0.804298, dt = 0.001709800, ready =  80.43%
+cycle = 470, time = 0.806007, dt = 0.001709785, ready =  80.60%
+cycle = 471, time = 0.807717, dt = 0.001709771, ready =  80.77%
+cycle = 472, time = 0.809427, dt = 0.001709756, ready =  80.94%
+cycle = 473, time = 0.811137, dt = 0.001709742, ready =  81.11%
+cycle = 474, time = 0.812846, dt = 0.001709728, ready =  81.28%
+cycle = 475, time = 0.814556, dt = 0.001709714, ready =  81.46%
+cycle = 476, time = 0.816266, dt = 0.001709700, ready =  81.63%
+cycle = 477, time = 0.817975, dt = 0.001709687, ready =  81.80%
+cycle = 478, time = 0.819685, dt = 0.001709674, ready =  81.97%
+cycle = 479, time = 0.821395, dt = 0.001709661, ready =  82.14%
+cycle = 480, time = 0.823104, dt = 0.001709648, ready =  82.31%
+cycle = 481, time = 0.824814, dt = 0.001709635, ready =  82.48%
+cycle = 482, time = 0.826524, dt = 0.001709622, ready =  82.65%
+cycle = 483, time = 0.828233, dt = 0.001709610, ready =  82.82%
+cycle = 484, time = 0.829943, dt = 0.001709598, ready =  82.99%
+cycle = 485, time = 0.831653, dt = 0.001709586, ready =  83.17%
+cycle = 486, time = 0.833362, dt = 0.001709574, ready =  83.34%
+cycle = 487, time = 0.835072, dt = 0.001709562, ready =  83.51%
+cycle = 488, time = 0.836781, dt = 0.001709550, ready =  83.68%
+cycle = 489, time = 0.838491, dt = 0.001709538, ready =  83.85%
+cycle = 490, time = 0.840200, dt = 0.001709527, ready =  84.02%
+cycle = 491, time = 0.841910, dt = 0.001709515, ready =  84.19%
+cycle = 492, time = 0.843619, dt = 0.001709504, ready =  84.36%
+cycle = 493, time = 0.845329, dt = 0.001709492, ready =  84.53%
+cycle = 494, time = 0.847038, dt = 0.001709481, ready =  84.70%
+cycle = 495, time = 0.848748, dt = 0.001709470, ready =  84.87%
+
+ -> saving 17. state at time = 0.848748 ... done
+
+cycle = 496, time = 0.850457, dt = 0.001709459, ready =  85.05%
+cycle = 497, time = 0.852167, dt = 0.001709448, ready =  85.22%
+cycle = 498, time = 0.853876, dt = 0.001709437, ready =  85.39%
+cycle = 499, time = 0.855585, dt = 0.001709426, ready =  85.56%
+cycle = 500, time = 0.857295, dt = 0.001709415, ready =  85.73%
+cycle = 501, time = 0.859004, dt = 0.001709404, ready =  85.90%
+cycle = 502, time = 0.860714, dt = 0.001709392, ready =  86.07%
+cycle = 503, time = 0.862423, dt = 0.001709381, ready =  86.24%
+cycle = 504, time = 0.864132, dt = 0.001709370, ready =  86.41%
+cycle = 505, time = 0.865842, dt = 0.001709359, ready =  86.58%
+cycle = 506, time = 0.867551, dt = 0.001709348, ready =  86.76%
+cycle = 507, time = 0.869260, dt = 0.001709337, ready =  86.93%
+cycle = 508, time = 0.870970, dt = 0.001709326, ready =  87.10%
+cycle = 509, time = 0.872679, dt = 0.001709298, ready =  87.27%
+cycle = 510, time = 0.874388, dt = 0.001709264, ready =  87.44%
+cycle = 511, time = 0.876098, dt = 0.001709229, ready =  87.61%
+cycle = 512, time = 0.877807, dt = 0.001709195, ready =  87.78%
+cycle = 513, time = 0.879516, dt = 0.001709160, ready =  87.95%
+cycle = 514, time = 0.881225, dt = 0.001709126, ready =  88.12%
+cycle = 515, time = 0.882934, dt = 0.001709091, ready =  88.29%
+cycle = 516, time = 0.884643, dt = 0.001709057, ready =  88.46%
+cycle = 517, time = 0.886352, dt = 0.001709023, ready =  88.64%
+cycle = 518, time = 0.888061, dt = 0.001708988, ready =  88.81%
+cycle = 519, time = 0.889770, dt = 0.001708954, ready =  88.98%
+cycle = 520, time = 0.891479, dt = 0.001708920, ready =  89.15%
+cycle = 521, time = 0.893188, dt = 0.001708886, ready =  89.32%
+cycle = 522, time = 0.894897, dt = 0.001708853, ready =  89.49%
+cycle = 523, time = 0.896606, dt = 0.001708819, ready =  89.66%
+cycle = 524, time = 0.898314, dt = 0.001708786, ready =  89.83%
+
+ -> saving 18. state at time = 0.898314 ... done
+
+cycle = 525, time = 0.900023, dt = 0.001708752, ready =  90.00%
+cycle = 526, time = 0.901732, dt = 0.001708719, ready =  90.17%
+cycle = 527, time = 0.903441, dt = 0.001708686, ready =  90.34%
+cycle = 528, time = 0.905149, dt = 0.001708653, ready =  90.51%
+cycle = 529, time = 0.906858, dt = 0.001708620, ready =  90.69%
+cycle = 530, time = 0.908566, dt = 0.001708588, ready =  90.86%
+cycle = 531, time = 0.910275, dt = 0.001708555, ready =  91.03%
+cycle = 532, time = 0.911984, dt = 0.001708523, ready =  91.20%
+cycle = 533, time = 0.913692, dt = 0.001708491, ready =  91.37%
+cycle = 534, time = 0.915401, dt = 0.001708459, ready =  91.54%
+cycle = 535, time = 0.917109, dt = 0.001708427, ready =  91.71%
+cycle = 536, time = 0.918817, dt = 0.001708396, ready =  91.88%
+cycle = 537, time = 0.920526, dt = 0.001708365, ready =  92.05%
+cycle = 538, time = 0.922234, dt = 0.001708334, ready =  92.22%
+cycle = 539, time = 0.923942, dt = 0.001708303, ready =  92.39%
+cycle = 540, time = 0.925651, dt = 0.001708272, ready =  92.57%
+cycle = 541, time = 0.927359, dt = 0.001708242, ready =  92.74%
+cycle = 542, time = 0.929067, dt = 0.001708212, ready =  92.91%
+cycle = 543, time = 0.930775, dt = 0.001708182, ready =  93.08%
+cycle = 544, time = 0.932483, dt = 0.001708152, ready =  93.25%
+cycle = 545, time = 0.934192, dt = 0.001708122, ready =  93.42%
+cycle = 546, time = 0.935900, dt = 0.001708093, ready =  93.59%
+cycle = 547, time = 0.937608, dt = 0.001708064, ready =  93.76%
+cycle = 548, time = 0.939316, dt = 0.001708035, ready =  93.93%
+cycle = 549, time = 0.941024, dt = 0.001708007, ready =  94.10%
+cycle = 550, time = 0.942732, dt = 0.001707979, ready =  94.27%
+cycle = 551, time = 0.944440, dt = 0.001707951, ready =  94.44%
+cycle = 552, time = 0.946148, dt = 0.001707923, ready =  94.61%
+cycle = 553, time = 0.947855, dt = 0.001707895, ready =  94.79%
+cycle = 554, time = 0.949563, dt = 0.001707868, ready =  94.96%
+
+ -> saving 19. state at time = 0.949563 ... done
+
+cycle = 555, time = 0.951271, dt = 0.001707841, ready =  95.13%
+cycle = 556, time = 0.952979, dt = 0.001707814, ready =  95.30%
+cycle = 557, time = 0.954687, dt = 0.001707788, ready =  95.47%
+cycle = 558, time = 0.956395, dt = 0.001707762, ready =  95.64%
+cycle = 559, time = 0.958102, dt = 0.001707736, ready =  95.81%
+cycle = 560, time = 0.959810, dt = 0.001707710, ready =  95.98%
+cycle = 561, time = 0.961518, dt = 0.001707685, ready =  96.15%
+cycle = 562, time = 0.963225, dt = 0.001707660, ready =  96.32%
+cycle = 563, time = 0.964933, dt = 0.001707635, ready =  96.49%
+cycle = 564, time = 0.966641, dt = 0.001707610, ready =  96.66%
+cycle = 565, time = 0.968348, dt = 0.001707586, ready =  96.83%
+cycle = 566, time = 0.970056, dt = 0.001707561, ready =  97.01%
+cycle = 567, time = 0.971763, dt = 0.001707538, ready =  97.18%
+cycle = 568, time = 0.973471, dt = 0.001707514, ready =  97.35%
+cycle = 569, time = 0.975178, dt = 0.001707491, ready =  97.52%
+cycle = 570, time = 0.976886, dt = 0.001707467, ready =  97.69%
+cycle = 571, time = 0.978593, dt = 0.001707444, ready =  97.86%
+cycle = 572, time = 0.980301, dt = 0.001707422, ready =  98.03%
+cycle = 573, time = 0.982008, dt = 0.001707399, ready =  98.20%
+cycle = 574, time = 0.983715, dt = 0.001707377, ready =  98.37%
+cycle = 575, time = 0.985423, dt = 0.001707355, ready =  98.54%
+cycle = 576, time = 0.987130, dt = 0.001707334, ready =  98.71%
+cycle = 577, time = 0.988837, dt = 0.001707312, ready =  98.88%
+cycle = 578, time = 0.990545, dt = 0.001707291, ready =  99.05%
+cycle = 579, time = 0.992252, dt = 0.001707270, ready =  99.23%
+cycle = 580, time = 0.993959, dt = 0.001707249, ready =  99.40%
+cycle = 581, time = 0.995666, dt = 0.001707228, ready =  99.57%
+cycle = 582, time = 0.997374, dt = 0.001707208, ready =  99.74%
+cycle = 583, time = 0.999081, dt = 0.001707188, ready =  99.91%
+
+ -> saving 20. state at time = 0.999081 ... done
+
+
+ -> 21 states saved
+
+normal termination
+
+elapsed time = 0 hours 0 minutes 6.08 seconds
+
+sphcofem: allocated memory: 6 records, usage: 33392, max: 657840
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1600: size: 2568, ptr: 0x6000d5158
+sphcofem:   ./, sphcofem.c, main, 1589: size: 30728, ptr: 0x6000c0518
+sphcofem:   ./, sphcofem.c, main, 1540: size: 24, ptr: 0x600059108
+sphcofem:   ./, sphcofem.c, main, 1539: size: 24, ptr: 0x600059098
+sphcofem:   ./, sphcofem.c, main, 1538: size: 24, ptr: 0x600059028
+sphcofem:   ./, sphcofem.c, main, 1537: size: 24, ptr: 0x600058fb8
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 657840, current: 0

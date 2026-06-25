@@ -1,0 +1,374 @@
+---------------
+SPHCOFEM solver
+---------------
+allocating memory ...
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 52 records, usage: 803760, max: 803760
+sphcofem: memory OK.
+
+domain and boundary reading ...
+
+file name
+ -> gas_1D_shock_tube.out
+ -> dimension = 1
+ -> termination time = 0.230768
+
+time controls
+ -> saving time interval = 0.010000
+ -> initial time step = 0.100000
+ -> maximum time step = 0.0 (not bounded)
+ -> Courant's number = 0.900000
+ -> stabile time step factor = 0.900000
+
+global acceleration field
+ -> global acceleration field ax = 0.000000
+ -> global acceleration field ay = 0.000000
+ -> global acceleration field az = 0.000000
+
+optimization control
+ -> data check = 1 (on)
+ -> data print = 1 (standard output)
+ -> cycle print = 10
+ -> nearest neighbour search = 0 (no nns clustering)
+ -> nns radius multiplier = 0.0 (ignored)
+ -> contact frequency = 1
+ -> integration scheme = 1 (central acceleration)
+ -> memory check active = 1 (on)
+
+SPH
+ -> viscosity type = 0 (artificial viscosity only)
+
+ -> artificial viscosity coeffitient alpha = 1.000000
+ -> artificial viscosity coeffitient beta = 1.000000
+ -> artificial viscosity coeffitient eta = 0.100000
+
+ -> artificial stress coeffitient zeta = 0.300000
+ -> artificial stress coeffitient n = 4.000000
+ -> artificial stress coeffitient theta = 0.010000
+
+ -> XSPH = 0 (off)
+ -> XSPH epsilon = 0.000000
+
+FEM
+ -> damping coeffitient c0 = 0.000000
+ -> damping coeffitient c1 = 0.000000
+
+save
+ -> time step = 1 (on)
+ -> particles kinetic energy = 1 (on)
+ -> particles internal energy = 1 (on)
+ -> particles potential energy = 1 (on)
+ -> nodes kinetic energy = 0 (off)
+ -> nodes disipation energy = 0 (off)
+ -> nodes deformation energy = 0 (off)
+ -> nodes potential energy = 0 (off)
+ -> total energy = 1 (on)
+ -> particles velocities = 1 (on)
+ -> particles velocity corrections = 0 (off)
+ -> particles accelerations = 1 (on)
+ -> particles forces = 1 (on)
+ -> particles densities = 1 (on)
+ -> particles changes of densities = 1 (on)
+ -> particles internal energies = 1 (on)
+ -> particles changes of internal energies = 1 (on)
+ -> particles pressures = 1 (on)
+ -> particles sound speeds = 1 (on)
+ -> particles smoothing lenghts = 1 (on)
+ -> particles deviatoric stress tensors = 1 (on)
+ -> particles change of deviatoric stress tensors = 1 (on)
+ -> particles deformation tensors = 1 (on)
+ -> particles rate of deformation tensors = 1 (on)
+ -> particles rotation tensors = 1 (on)
+ -> nodal velocities = 0 (off)
+ -> nodal accelerations = 0 (off)
+ -> nodal forces = 0 (off)
+ -> rigid bodies rotation = 0 (off)
+ -> rigid bodies translational velocity = 0 (off)
+ -> rigid bodies rotational velocity = 0 (off)
+ -> rigid bodies translational acceleration = 0 (off)
+ -> rigid bodies rotational acceleration = 0 (off)
+ -> rigid bodies forces = 0 (off)
+ -> rigid bodies moments = 0 (off)
+ -> contact forces = 0 (off)
+ -> rigid bodies centre of gravity position= 0 (off)
+
+material number 1
+ -> domain = 1
+ -> type: gas
+ -> density = 1.000000
+ -> viscosity = 0.000000
+ -> absolute temperature = 0.003500
+ -> adiabatic coeffitient = 1.400000
+ -> constant volume heat coefficient = 720.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+material number 2
+ -> domain = 1
+ -> type: gas
+ -> density = 0.250000
+ -> viscosity = 0.000000
+ -> absolute temperature = 0.002500
+ -> adiabatic coeffitient = 1.400000
+ -> constant volume heat coefficient = 720.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+solution ...
+
+ -> 0 functions
+ -> 2 materials
+ -> 0 contacts
+ -> 999 particles
+ -> 0 nodes
+ -> 0 elements
+ -> 999 initial nodal pressures
+ -> 0 initial nodal velocities
+ -> 0 nodal acceleration fields
+ -> 0 nodal forces
+ -> 0 nodal dampings
+ -> 0 nodal boundary conditions
+ -> 0 rigid bodies
+
+cycle = 0, time = 0.000000, dt = not set, ready =   0.00%
+
+ -> saving 0. state at time = 0.000000 ... done
+
+cycle = 10, time = 0.001575, dt = 0.000157500, ready =   0.68%
+cycle = 20, time = 0.003150, dt = 0.000157500, ready =   1.37%
+cycle = 30, time = 0.004725, dt = 0.000157500, ready =   2.05%
+cycle = 40, time = 0.006300, dt = 0.000157500, ready =   2.73%
+cycle = 50, time = 0.007875, dt = 0.000157500, ready =   3.41%
+cycle = 60, time = 0.009450, dt = 0.000157500, ready =   4.10%
+
+ -> saving 1. state at time = 0.009922 ... done
+
+cycle = 70, time = 0.011025, dt = 0.000157500, ready =   4.78%
+cycle = 80, time = 0.012600, dt = 0.000157500, ready =   5.46%
+cycle = 90, time = 0.014175, dt = 0.000157500, ready =   6.14%
+cycle = 100, time = 0.015750, dt = 0.000157500, ready =   6.83%
+cycle = 110, time = 0.017325, dt = 0.000157500, ready =   7.51%
+cycle = 120, time = 0.018900, dt = 0.000157500, ready =   8.19%
+
+ -> saving 2. state at time = 0.019845 ... done
+
+cycle = 130, time = 0.020475, dt = 0.000157500, ready =   8.87%
+cycle = 140, time = 0.022050, dt = 0.000157500, ready =   9.56%
+cycle = 150, time = 0.023625, dt = 0.000157500, ready =  10.24%
+cycle = 160, time = 0.025200, dt = 0.000157500, ready =  10.92%
+cycle = 170, time = 0.026775, dt = 0.000157500, ready =  11.60%
+cycle = 180, time = 0.028350, dt = 0.000157500, ready =  12.29%
+cycle = 190, time = 0.029925, dt = 0.000157500, ready =  12.97%
+
+ -> saving 3. state at time = 0.029925 ... done
+
+cycle = 200, time = 0.031500, dt = 0.000157500, ready =  13.65%
+cycle = 210, time = 0.033075, dt = 0.000157500, ready =  14.33%
+cycle = 220, time = 0.034650, dt = 0.000157500, ready =  15.02%
+cycle = 230, time = 0.036225, dt = 0.000157500, ready =  15.70%
+cycle = 240, time = 0.037800, dt = 0.000157500, ready =  16.38%
+cycle = 250, time = 0.039375, dt = 0.000157500, ready =  17.06%
+
+ -> saving 4. state at time = 0.039848 ... done
+
+cycle = 260, time = 0.040950, dt = 0.000157500, ready =  17.75%
+cycle = 270, time = 0.042525, dt = 0.000157500, ready =  18.43%
+cycle = 280, time = 0.044100, dt = 0.000157500, ready =  19.11%
+cycle = 290, time = 0.045675, dt = 0.000157500, ready =  19.79%
+cycle = 300, time = 0.047250, dt = 0.000157500, ready =  20.48%
+cycle = 310, time = 0.048825, dt = 0.000157500, ready =  21.16%
+
+ -> saving 5. state at time = 0.049927 ... done
+
+cycle = 320, time = 0.050400, dt = 0.000157500, ready =  21.84%
+cycle = 330, time = 0.051975, dt = 0.000157500, ready =  22.52%
+cycle = 340, time = 0.053550, dt = 0.000157500, ready =  23.21%
+cycle = 350, time = 0.055125, dt = 0.000157500, ready =  23.89%
+cycle = 360, time = 0.056700, dt = 0.000157500, ready =  24.57%
+cycle = 370, time = 0.058275, dt = 0.000157500, ready =  25.25%
+cycle = 380, time = 0.059850, dt = 0.000157500, ready =  25.94%
+
+ -> saving 6. state at time = 0.059850 ... done
+
+cycle = 390, time = 0.061425, dt = 0.000157500, ready =  26.62%
+cycle = 400, time = 0.063000, dt = 0.000157500, ready =  27.30%
+cycle = 410, time = 0.064575, dt = 0.000157500, ready =  27.98%
+cycle = 420, time = 0.066150, dt = 0.000157500, ready =  28.67%
+cycle = 430, time = 0.067725, dt = 0.000157500, ready =  29.35%
+cycle = 440, time = 0.069300, dt = 0.000157500, ready =  30.03%
+
+ -> saving 7. state at time = 0.069930 ... done
+
+cycle = 450, time = 0.070875, dt = 0.000157500, ready =  30.71%
+cycle = 460, time = 0.072450, dt = 0.000157500, ready =  31.40%
+cycle = 470, time = 0.074025, dt = 0.000157500, ready =  32.08%
+cycle = 480, time = 0.075600, dt = 0.000157500, ready =  32.76%
+cycle = 490, time = 0.077175, dt = 0.000157500, ready =  33.44%
+cycle = 500, time = 0.078750, dt = 0.000157500, ready =  34.13%
+
+ -> saving 8. state at time = 0.079853 ... done
+
+cycle = 510, time = 0.080325, dt = 0.000157500, ready =  34.81%
+cycle = 520, time = 0.081900, dt = 0.000157500, ready =  35.49%
+cycle = 530, time = 0.083475, dt = 0.000157500, ready =  36.17%
+cycle = 540, time = 0.085050, dt = 0.000157500, ready =  36.86%
+cycle = 550, time = 0.086625, dt = 0.000157500, ready =  37.54%
+cycle = 560, time = 0.088200, dt = 0.000157500, ready =  38.22%
+cycle = 570, time = 0.089775, dt = 0.000157500, ready =  38.90%
+
+ -> saving 9. state at time = 0.089933 ... done
+
+cycle = 580, time = 0.091350, dt = 0.000157500, ready =  39.59%
+cycle = 590, time = 0.092925, dt = 0.000157500, ready =  40.27%
+cycle = 600, time = 0.094500, dt = 0.000157500, ready =  40.95%
+cycle = 610, time = 0.096075, dt = 0.000157500, ready =  41.63%
+cycle = 620, time = 0.097650, dt = 0.000157500, ready =  42.32%
+cycle = 630, time = 0.099225, dt = 0.000157500, ready =  43.00%
+
+ -> saving 10. state at time = 0.099855 ... done
+
+cycle = 640, time = 0.100800, dt = 0.000157500, ready =  43.68%
+cycle = 650, time = 0.102375, dt = 0.000157500, ready =  44.36%
+cycle = 660, time = 0.103950, dt = 0.000157500, ready =  45.05%
+cycle = 670, time = 0.105525, dt = 0.000157500, ready =  45.73%
+cycle = 680, time = 0.107100, dt = 0.000157500, ready =  46.41%
+cycle = 690, time = 0.108675, dt = 0.000157500, ready =  47.09%
+
+ -> saving 11. state at time = 0.109935 ... done
+
+cycle = 700, time = 0.110250, dt = 0.000157500, ready =  47.78%
+cycle = 710, time = 0.111825, dt = 0.000157500, ready =  48.46%
+cycle = 720, time = 0.113400, dt = 0.000157500, ready =  49.14%
+cycle = 730, time = 0.114975, dt = 0.000157500, ready =  49.82%
+cycle = 740, time = 0.116550, dt = 0.000157500, ready =  50.51%
+cycle = 750, time = 0.118125, dt = 0.000157500, ready =  51.19%
+cycle = 760, time = 0.119700, dt = 0.000157500, ready =  51.87%
+
+ -> saving 12. state at time = 0.119858 ... done
+
+cycle = 770, time = 0.121275, dt = 0.000157500, ready =  52.55%
+cycle = 780, time = 0.122850, dt = 0.000157500, ready =  53.24%
+cycle = 790, time = 0.124425, dt = 0.000157500, ready =  53.92%
+cycle = 800, time = 0.126000, dt = 0.000157500, ready =  54.60%
+cycle = 810, time = 0.127575, dt = 0.000157500, ready =  55.28%
+cycle = 820, time = 0.129150, dt = 0.000157500, ready =  55.97%
+
+ -> saving 13. state at time = 0.129938 ... done
+
+cycle = 830, time = 0.130725, dt = 0.000157500, ready =  56.65%
+cycle = 840, time = 0.132300, dt = 0.000157500, ready =  57.33%
+cycle = 850, time = 0.133875, dt = 0.000157500, ready =  58.01%
+cycle = 860, time = 0.135450, dt = 0.000157500, ready =  58.70%
+cycle = 870, time = 0.137025, dt = 0.000157500, ready =  59.38%
+cycle = 880, time = 0.138600, dt = 0.000157500, ready =  60.06%
+
+ -> saving 14. state at time = 0.139860 ... done
+
+cycle = 890, time = 0.140175, dt = 0.000157500, ready =  60.74%
+cycle = 900, time = 0.141750, dt = 0.000157500, ready =  61.43%
+cycle = 910, time = 0.143325, dt = 0.000157500, ready =  62.11%
+cycle = 920, time = 0.144900, dt = 0.000157500, ready =  62.79%
+cycle = 930, time = 0.146475, dt = 0.000157500, ready =  63.47%
+cycle = 940, time = 0.148050, dt = 0.000157500, ready =  64.16%
+cycle = 950, time = 0.149625, dt = 0.000157500, ready =  64.84%
+
+ -> saving 15. state at time = 0.149940 ... done
+
+cycle = 960, time = 0.151200, dt = 0.000157500, ready =  65.52%
+cycle = 970, time = 0.152775, dt = 0.000157500, ready =  66.20%
+cycle = 980, time = 0.154350, dt = 0.000157500, ready =  66.89%
+cycle = 990, time = 0.155925, dt = 0.000157500, ready =  67.57%
+cycle = 1000, time = 0.157500, dt = 0.000157500, ready =  68.25%
+cycle = 1010, time = 0.159075, dt = 0.000157500, ready =  68.93%
+
+ -> saving 16. state at time = 0.159863 ... done
+
+cycle = 1020, time = 0.160650, dt = 0.000157500, ready =  69.62%
+cycle = 1030, time = 0.162225, dt = 0.000157500, ready =  70.30%
+cycle = 1040, time = 0.163800, dt = 0.000157500, ready =  70.98%
+cycle = 1050, time = 0.165375, dt = 0.000157500, ready =  71.66%
+cycle = 1060, time = 0.166950, dt = 0.000157500, ready =  72.35%
+cycle = 1070, time = 0.168525, dt = 0.000157500, ready =  73.03%
+
+ -> saving 17. state at time = 0.169943 ... done
+
+cycle = 1080, time = 0.170100, dt = 0.000157500, ready =  73.71%
+cycle = 1090, time = 0.171675, dt = 0.000157500, ready =  74.39%
+cycle = 1100, time = 0.173250, dt = 0.000157500, ready =  75.08%
+cycle = 1110, time = 0.174825, dt = 0.000157500, ready =  75.76%
+cycle = 1120, time = 0.176400, dt = 0.000157500, ready =  76.44%
+cycle = 1130, time = 0.177975, dt = 0.000157500, ready =  77.12%
+cycle = 1140, time = 0.179550, dt = 0.000157500, ready =  77.81%
+
+ -> saving 18. state at time = 0.179865 ... done
+
+cycle = 1150, time = 0.181125, dt = 0.000157500, ready =  78.49%
+cycle = 1160, time = 0.182700, dt = 0.000157500, ready =  79.17%
+cycle = 1170, time = 0.184275, dt = 0.000157500, ready =  79.85%
+cycle = 1180, time = 0.185850, dt = 0.000157500, ready =  80.54%
+cycle = 1190, time = 0.187425, dt = 0.000157500, ready =  81.22%
+cycle = 1200, time = 0.189000, dt = 0.000157500, ready =  81.90%
+
+ -> saving 19. state at time = 0.189945 ... done
+
+cycle = 1210, time = 0.190575, dt = 0.000157500, ready =  82.58%
+cycle = 1220, time = 0.192150, dt = 0.000157500, ready =  83.27%
+cycle = 1230, time = 0.193725, dt = 0.000157500, ready =  83.95%
+cycle = 1240, time = 0.195300, dt = 0.000157500, ready =  84.63%
+cycle = 1250, time = 0.196875, dt = 0.000157500, ready =  85.31%
+cycle = 1260, time = 0.198450, dt = 0.000157500, ready =  86.00%
+
+ -> saving 20. state at time = 0.199868 ... done
+
+cycle = 1270, time = 0.200025, dt = 0.000157500, ready =  86.68%
+cycle = 1280, time = 0.201600, dt = 0.000157500, ready =  87.36%
+cycle = 1290, time = 0.203175, dt = 0.000157500, ready =  88.04%
+cycle = 1300, time = 0.204750, dt = 0.000157500, ready =  88.73%
+cycle = 1310, time = 0.206325, dt = 0.000157500, ready =  89.41%
+cycle = 1320, time = 0.207900, dt = 0.000157500, ready =  90.09%
+cycle = 1330, time = 0.209475, dt = 0.000157500, ready =  90.77%
+
+ -> saving 21. state at time = 0.209948 ... done
+
+cycle = 1340, time = 0.211050, dt = 0.000157500, ready =  91.46%
+cycle = 1350, time = 0.212625, dt = 0.000157500, ready =  92.14%
+cycle = 1360, time = 0.214200, dt = 0.000157500, ready =  92.82%
+cycle = 1370, time = 0.215775, dt = 0.000157500, ready =  93.50%
+cycle = 1380, time = 0.217350, dt = 0.000157500, ready =  94.19%
+cycle = 1390, time = 0.218925, dt = 0.000157500, ready =  94.87%
+
+ -> saving 22. state at time = 0.219870 ... done
+
+cycle = 1400, time = 0.220500, dt = 0.000157500, ready =  95.55%
+cycle = 1410, time = 0.222075, dt = 0.000157500, ready =  96.23%
+cycle = 1420, time = 0.223650, dt = 0.000157500, ready =  96.92%
+cycle = 1430, time = 0.225225, dt = 0.000157500, ready =  97.60%
+cycle = 1440, time = 0.226800, dt = 0.000157500, ready =  98.28%
+cycle = 1450, time = 0.228375, dt = 0.000157500, ready =  98.96%
+cycle = 1460, time = 0.229950, dt = 0.000157500, ready =  99.65%
+
+ -> saving 23. state at time = 0.229950 ... done
+
+
+ -> 24 states saved
+
+normal termination
+
+elapsed time = 0 hours 0 minutes 10.14 seconds
+
+sphcofem: allocated memory: 6 records, usage: 52056, max: 907680
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1600: size: 4000, ptr: 0x60011a338
+sphcofem:   ./, sphcofem.c, main, 1589: size: 47960, ptr: 0x6000f9dc8
+sphcofem:   ./, sphcofem.c, main, 1540: size: 24, ptr: 0x600059108
+sphcofem:   ./, sphcofem.c, main, 1539: size: 24, ptr: 0x600059098
+sphcofem:   ./, sphcofem.c, main, 1538: size: 24, ptr: 0x600059028
+sphcofem:   ./, sphcofem.c, main, 1537: size: 24, ptr: 0x600058fb8
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 907680, current: 0

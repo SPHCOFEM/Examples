@@ -1,0 +1,253 @@
+---------------
+SPHCOFEM solver
+---------------
+allocating memory ...
+sphcofem: checking memory integrity in
+sphcofem: ./, sphcofem.c, main(), 1820:
+sphcofem: allocated memory: 82 records, usage: 2574960, max: 2574960
+sphcofem: memory OK.
+
+domain and boundary reading ...
+
+file name
+ -> liquid_2D_broken_dam_0.out
+ -> dimension = 2
+ -> termination time = 0.200000
+
+time controls
+ -> saving time interval = 0.010000
+ -> initial time step = 0.100000
+ -> maximum time step = 0.0 (not bounded)
+ -> Courant's number = 0.900000
+ -> stabile time step factor = 0.900000
+
+global acceleration field
+ -> global acceleration field ax = 0.000000
+ -> global acceleration field ay = -9.810000
+ -> global acceleration field az = 0.000000
+
+optimization control
+ -> data check = 1 (on)
+ -> data print = 1 (standard output)
+ -> cycle print = 10
+ -> nearest neighbour search = 0 (no nns clustering)
+ -> nns radius multiplier = 0.0 (ignored)
+ -> contact frequency = 1
+ -> integration scheme = 0 (Euler method)
+ -> memory check active = 1 (on)
+
+SPH
+ -> viscosity type = 0 (artificial viscosity only)
+
+ -> artificial viscosity coeffitient alpha = 1.200000
+ -> artificial viscosity coeffitient beta = 1.500000
+ -> artificial viscosity coeffitient eta = 0.100000
+
+ -> artificial stress coeffitient zeta = 0.300000
+ -> artificial stress coeffitient n = 4.000000
+ -> artificial stress coeffitient theta = 0.010000
+
+ -> XSPH = 0 (off)
+ -> XSPH epsilon = 0.000000
+
+FEM
+ -> damping coeffitient c0 = 0.000000
+ -> damping coeffitient c1 = 0.000000
+
+save
+ -> time step = 1 (on)
+ -> particles kinetic energy = 1 (on)
+ -> particles internal energy = 1 (on)
+ -> particles potential energy = 1 (on)
+ -> nodes kinetic energy = 1 (on)
+ -> nodes disipation energy = 1 (on)
+ -> nodes deformation energy = 1 (on)
+ -> nodes potential energy = 1 (on)
+ -> total energy = 1 (on)
+ -> particles velocities = 1 (on)
+ -> particles velocity corrections = 0 (off)
+ -> particles accelerations = 1 (on)
+ -> particles forces = 1 (on)
+ -> particles densities = 1 (on)
+ -> particles changes of densities = 1 (on)
+ -> particles internal energies = 1 (on)
+ -> particles changes of internal energies = 1 (on)
+ -> particles pressures = 1 (on)
+ -> particles sound speeds = 1 (on)
+ -> particles smoothing lenghts = 1 (on)
+ -> particles deviatoric stress tensors = 1 (on)
+ -> particles change of deviatoric stress tensors = 1 (on)
+ -> particles deformation tensors = 1 (on)
+ -> particles rate of deformation tensors = 1 (on)
+ -> particles rotation tensors = 1 (on)
+ -> nodal velocities = 1 (on)
+ -> nodal accelerations = 1 (on)
+ -> nodal forces = 1 (on)
+ -> rigid bodies rotation = 0 (off)
+ -> rigid bodies translational velocity = 0 (off)
+ -> rigid bodies rotational velocity = 0 (off)
+ -> rigid bodies translational acceleration = 0 (off)
+ -> rigid bodies rotational acceleration = 0 (off)
+ -> rigid bodies forces = 0 (off)
+ -> rigid bodies moments = 0 (off)
+ -> contact forces = 0 (off)
+ -> rigid bodies centre of gravity position= 1 (on)
+
+material number 1
+ -> domain = 1
+ -> type: SPH
+ -> density = 996.000000
+ -> viscosity = 0.001000
+ -> first free coefficient = 300.000000
+ -> initial pressure = 0.000000
+ -> power in equation of state = 7.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+material number 2
+ -> domain = 1
+ -> type: FEM
+ -> density = 1.000000
+ -> Poisson's ratio = 0.300000
+ -> Young's modulus = 1.000000
+ -> thickness / area = 0.001000
+ -> damping = 0.000000
+ -> first auxiliary coefficient = 0.000000
+ -> second auxiliary coefficient = 0.000000
+ -> third auxiliary coefficient = 0.000000
+ -> fourth auxiliary coefficient = 0.000000
+
+contact number 1
+ -> slave material = 1
+ -> master material = 2
+ -> contact type = 1 (soft contact)
+ -> ct = 0.000450
+ -> klin = 1.000000
+ -> knon = 6.000000
+ -> kf = 0.000000
+ -> kd = 0.000000
+
+solution ...
+
+ -> 0 functions
+ -> 2 materials
+ -> 1 contacts
+ -> 3249 particles
+ -> 3 nodes
+ -> 2 elements
+ -> 0 initial nodal pressures
+ -> 0 initial nodal velocities
+ -> 0 nodal acceleration fields
+ -> 0 nodal forces
+ -> 0 nodal dampings
+ -> 3 nodal boundary conditions
+ -> 0 rigid bodies
+
+cycle = 0, time = 0.000000, dt = not set, ready =   0.00%
+
+ -> saving 0. state at time = 0.000000 ... done
+
+cycle = 10, time = 0.001298, dt = 0.000129836, ready =   0.65%
+cycle = 20, time = 0.002597, dt = 0.000129836, ready =   1.30%
+cycle = 30, time = 0.003895, dt = 0.000129836, ready =   1.95%
+cycle = 40, time = 0.005193, dt = 0.000129836, ready =   2.60%
+cycle = 50, time = 0.006492, dt = 0.000129836, ready =   3.25%
+cycle = 60, time = 0.007790, dt = 0.000129836, ready =   3.90%
+cycle = 70, time = 0.009089, dt = 0.000129836, ready =   4.54%
+
+ -> saving 1. state at time = 0.009997 ... done
+
+cycle = 80, time = 0.010387, dt = 0.000129836, ready =   5.19%
+cycle = 90, time = 0.011685, dt = 0.000129836, ready =   5.84%
+cycle = 100, time = 0.012984, dt = 0.000129836, ready =   6.49%
+cycle = 110, time = 0.014282, dt = 0.000129836, ready =   7.14%
+cycle = 120, time = 0.015580, dt = 0.000129836, ready =   7.79%
+cycle = 130, time = 0.016879, dt = 0.000129836, ready =   8.44%
+cycle = 140, time = 0.018177, dt = 0.000129836, ready =   9.09%
+cycle = 150, time = 0.019475, dt = 0.000129836, ready =   9.74%
+
+ -> saving 2. state at time = 0.019995 ... done
+
+cycle = 160, time = 0.020774, dt = 0.000129836, ready =  10.39%
+cycle = 170, time = 0.022072, dt = 0.000129836, ready =  11.04%
+cycle = 180, time = 0.023370, dt = 0.000129836, ready =  11.69%
+cycle = 190, time = 0.024669, dt = 0.000129836, ready =  12.33%
+cycle = 200, time = 0.025967, dt = 0.000129836, ready =  12.98%
+cycle = 210, time = 0.027266, dt = 0.000129836, ready =  13.63%
+cycle = 220, time = 0.028564, dt = 0.000129836, ready =  14.28%
+cycle = 230, time = 0.029862, dt = 0.000129836, ready =  14.93%
+
+ -> saving 3. state at time = 0.029992 ... done
+
+cycle = 240, time = 0.031161, dt = 0.000129836, ready =  15.58%
+cycle = 250, time = 0.032459, dt = 0.000129836, ready =  16.23%
+cycle = 260, time = 0.033757, dt = 0.000129836, ready =  16.88%
+cycle = 270, time = 0.035056, dt = 0.000129836, ready =  17.53%
+cycle = 280, time = 0.036354, dt = 0.000129836, ready =  18.18%
+cycle = 290, time = 0.037652, dt = 0.000129836, ready =  18.83%
+cycle = 300, time = 0.038951, dt = 0.000129836, ready =  19.48%
+
+ -> saving 4. state at time = 0.039989 ... done
+
+cycle = 310, time = 0.040249, dt = 0.000129836, ready =  20.12%
+cycle = 320, time = 0.041547, dt = 0.000129836, ready =  20.77%
+cycle = 330, time = 0.042846, dt = 0.000129836, ready =  21.42%
+cycle = 340, time = 0.044144, dt = 0.000129836, ready =  22.07%
+cycle = 350, time = 0.045443, dt = 0.000129836, ready =  22.72%
+cycle = 360, time = 0.046741, dt = 0.000129836, ready =  23.37%
+cycle = 370, time = 0.048039, dt = 0.000129829, ready =  24.02%
+cycle = 380, time = 0.049245, dt = 0.000111174, ready =  24.62%
+
+ -> saving 5. state at time = 0.049977 ... done
+
+cycle = 390, time = 0.050215, dt = 0.000078599, ready =  25.11%
+cycle = 400, time = 0.050844, dt = 0.000044452, ready =  25.42%
+cycle = 410, time = 0.051185, dt = 0.000021898, ready =  25.59%
+cycle = 420, time = 0.051378, dt = 0.000015567, ready =  25.69%
+cycle = 430, time = 0.051476, dt = 0.000007512, ready =  25.74%
+cycle = 440, time = 0.051529, dt = 0.000003846, ready =  25.76%
+cycle = 450, time = 0.051559, dt = 0.000002049, ready =  25.78%
+cycle = 460, time = 0.051573, dt = 0.000001318, ready =  25.79%
+cycle = 470, time = 0.051582, dt = 0.000000527, ready =  25.79%
+cycle = 480, time = 0.051587, dt = 0.000000318, ready =  25.79%
+cycle = 490, time = 0.051589, dt = 0.000000174, ready =  25.79%
+cycle = 500, time = 0.051591, dt = 0.000000136, ready =  25.80%
+cycle = 510, time = 0.051591, dt = 0.000000045, ready =  25.80%
+cycle = 520, time = 0.051592, dt = 0.000000029, ready =  25.80%
+cycle = 530, time = 0.051592, dt = 0.000000016, ready =  25.80%
+cycle = 540, time = 0.051592, dt = 0.000000009, ready =  25.80%
+cycle = 550, time = 0.051592, dt = 0.000000005, ready =  25.80%
+cycle = 560, time = 0.051592, dt = 0.000000003, ready =  25.80%
+cycle = 570, time = 0.051592, dt = 0.000000002, ready =  25.80%
+cycle = 580, time = 0.051592, dt = 0.000000001, ready =  25.80%
+
+ERROR: time step 0.000000 is too small!
+
+saving error state ...
+
+error termination
+
+done
+
+ -> 6 states + 1 error state saved
+
+
+error termination
+
+elapsed time = 0 hours 1 minutes 5.20 seconds
+
+sphcofem: allocated memory: 8 records, usage: 169104, max: 2991832
+sphcofem: printing max: 10
+sphcofem:   ./, sphcofem.c, main, 1647: size: 16, ptr: 0x6002cec08
+sphcofem:   ./, sphcofem.c, main, 1641: size: 32, ptr: 0x6002ce988
+sphcofem:   ./, sphcofem.c, main, 1600: size: 13000, ptr: 0x6002cb0e8
+sphcofem:   ./, sphcofem.c, main, 1589: size: 155960, ptr: 0x600262368
+sphcofem:   ./, sphcofem.c, main, 1540: size: 24, ptr: 0x600059108
+sphcofem:   ./, sphcofem.c, main, 1539: size: 24, ptr: 0x600059098
+sphcofem:   ./, sphcofem.c, main, 1538: size: 24, ptr: 0x600059028
+sphcofem:   ./, sphcofem.c, main, 1537: size: 24, ptr: 0x600058fb8
+sphcofem: done.
+sphcofem: freeing garbage.
+sphcofem: ./, allocator.c, exitfun(), 490: memory max: 2991832, current: 0

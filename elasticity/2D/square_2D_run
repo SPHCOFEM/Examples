@@ -1,0 +1,11 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/2D
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < square_2D_tension.in > square_2D_tension.txt
+../../../solver/source/GCC/sphcofem < square_2D_compression.in > square_2D_compression.txt
+../../../solver/source/GCC/sphcofem < square_2D_shear.in > square_2D_shear.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"

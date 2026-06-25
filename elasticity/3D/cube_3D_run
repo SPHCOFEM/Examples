@@ -1,0 +1,11 @@
+cd c:/users/hyncik/work/hbm/sphcofem/models/elasticity/3D
+
+clear
+start=$(date +%s)
+
+../../../solver/source/GCC/sphcofem < cube_3D_tension.in > cube_3D_tension.txt
+../../../solver/source/GCC/sphcofem < cube_3D_compression.in > cube_3D_compression.txt
+../../../solver/source/GCC/sphcofem < cube_3D_shear.in > cube_3D_shear.txt
+
+end=$(date +%s)
+echo "Elapsed Time: $(($end-$start)) seconds"
